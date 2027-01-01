@@ -3,50 +3,126 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A Fishing Company, LLC: Kayak Rentals and Gear, Miami</title>
+<title>A Fishing Company, LLC — Media Holding Company, Miami</title>
+<meta name="description" content="A Fishing Company, LLC is a Miami media holding company. Home of Aliex Folgueira, Aliex Fishing, AliexAi, and The Warehouse.">
 <style>
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #07304a; background: #f2fbff; }
-  header { background: #07304a; color: #fff; padding: 14px 20px; font-weight: bold; letter-spacing: 1px; }
-  .hero { text-align: center; padding: 64px 20px 40px; background: linear-gradient(180deg, #00a3b4, #07304a); color: #fff; }
-  .hero h1 { font-size: 42px; margin: 0 0 10px; }
-  .hero p { font-size: 19px; margin: 0 auto; max-width: 560px; }
-  .cards { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; padding: 36px 16px; max-width: 900px; margin: 0 auto; }
-  .card { background: #fff; border: 2px solid #00a3b4; border-radius: 14px; padding: 22px; width: 400px; max-width: 92vw; }
-  .card h2 { margin: 0 0 8px; color: #00a3b4; font-size: 24px; }
-  .soon { display: inline-block; background: #c6ec3a; color: #07304a; font-weight: bold; padding: 3px 12px; border-radius: 20px; font-size: 13px; }
-  .visit { text-align: center; padding: 10px 16px 50px; }
-  .visit h2 { color: #07304a; }
-  .btn { display: inline-block; margin: 6px; padding: 12px 22px; border-radius: 30px; background: #00a3b4; color: #fff; text-decoration: none; font-weight: bold; }
-  .btn.alt { background: #07304a; }
-  footer { background: #07304a; color: #fff; text-align: center; padding: 18px; font-size: 14px; }
-  @media print { .btn { border: 1px solid #07304a; color: #07304a; background: #fff; } }
+  body { margin: 0; font-family: Georgia, 'Times New Roman', serif; color: #0b2237; background: #07182b; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  header { border-bottom: 1px solid rgba(255,255,255,.14); }
+  .topbar { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; color: #fff; }
+  .mark { font-size: 15px; letter-spacing: 4px; font-weight: bold; }
+  .mark span { color: #00c2d6; }
+  .topbar .loc { font-family: Arial, Helvetica, sans-serif; font-size: 12px; letter-spacing: 2px; color: #9db8c9; text-transform: uppercase; }
+  .hero { text-align: center; padding: 84px 20px 30px; color: #fff; }
+  .hero .kicker { font-family: Arial, Helvetica, sans-serif; font-size: 12px; letter-spacing: 5px; color: #c6ec3a; text-transform: uppercase; margin: 0 0 22px; }
+  .hero h1 { font-size: 54px; line-height: 1.08; margin: 0 auto 20px; max-width: 760px; font-weight: normal; }
+  .hero h1 em { color: #00c2d6; font-style: italic; }
+  .hero p { font-family: Arial, Helvetica, sans-serif; font-size: 17px; line-height: 1.65; color: #c3d5e2; max-width: 620px; margin: 0 auto; }
+  .rule { width: 64px; height: 2px; background: #c6ec3a; margin: 38px auto 0; }
+  .stats { display: flex; flex-wrap: wrap; justify-content: center; gap: 0; margin: 54px auto 6px; max-width: 900px; }
+  .stat { flex: 1 1 200px; text-align: center; padding: 18px 10px; border-left: 1px solid rgba(255,255,255,.12); }
+  .stat:first-child { border-left: none; }
+  .stat .num { font-size: 34px; color: #fff; }
+  .stat .lab { font-family: Arial, Helvetica, sans-serif; font-size: 11px; letter-spacing: 3px; color: #9db8c9; text-transform: uppercase; margin-top: 6px; }
+  .portfolio { background: #f6f9fb; margin-top: 64px; padding: 64px 0 70px; }
+  .portfolio .kicker { text-align: center; font-family: Arial, Helvetica, sans-serif; font-size: 12px; letter-spacing: 5px; color: #00a3b4; text-transform: uppercase; margin: 0 0 12px; }
+  .portfolio h2 { text-align: center; font-size: 36px; font-weight: normal; margin: 0 0 8px; color: #07304a; }
+  .portfolio .sub { text-align: center; font-family: Arial, Helvetica, sans-serif; color: #54707f; font-size: 15px; margin: 0 auto 40px; max-width: 560px; line-height: 1.6; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+  .card { background: #fff; border: 1px solid #dde7ee; border-top: 4px solid #07304a; padding: 28px 26px 24px; }
+  .card.ai { border-top-color: #00a3b4; }
+  .card .plat { font-family: Arial, Helvetica, sans-serif; font-size: 11px; letter-spacing: 3px; color: #00a3b4; text-transform: uppercase; }
+  .card h3 { font-size: 26px; margin: 10px 0 4px; color: #07304a; font-weight: normal; }
+  .card .handle { font-family: Arial, Helvetica, sans-serif; font-size: 13px; color: #7d97a8; margin: 0 0 12px; }
+  .card p { font-family: Arial, Helvetica, sans-serif; font-size: 14.5px; line-height: 1.65; color: #3d5a6b; margin: 0 0 18px; }
+  .btn { display: inline-block; font-family: Arial, Helvetica, sans-serif; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; padding: 11px 20px; border: 1px solid #07304a; color: #07304a; text-decoration: none; }
+  .btn:hover { background: #07304a; color: #fff; }
+  .btn.soon { border-color: #b9cbd6; color: #7d97a8; pointer-events: none; }
+  .ventures { padding: 58px 0 64px; color: #fff; text-align: center; }
+  .ventures .kicker { font-family: Arial, Helvetica, sans-serif; font-size: 12px; letter-spacing: 5px; color: #c6ec3a; text-transform: uppercase; margin: 0 0 14px; }
+  .ventures h2 { font-size: 30px; font-weight: normal; margin: 0 0 12px; }
+  .ventures p { font-family: Arial, Helvetica, sans-serif; color: #c3d5e2; font-size: 15px; line-height: 1.65; max-width: 600px; margin: 0 auto; }
+  .ventures .soon { display: inline-block; margin-top: 18px; font-family: Arial, Helvetica, sans-serif; font-size: 11px; letter-spacing: 3px; border: 1px solid rgba(255,255,255,.35); color: #fff; padding: 8px 16px; text-transform: uppercase; }
+  footer { border-top: 1px solid rgba(255,255,255,.14); padding: 26px 0 34px; text-align: center; color: #9db8c9; font-family: Arial, Helvetica, sans-serif; font-size: 13px; line-height: 1.7; }
+  footer a { color: #00c2d6; text-decoration: none; }
+  @media (max-width: 640px) { .hero h1 { font-size: 38px; } .stat { border-left: none; } }
+  @media print { body { background: #fff; } .hero, .ventures, header, footer { color: #07304a; } .hero p, .ventures p, footer { color: #3d5a6b; } }
 </style>
 </head>
 <body>
-<header>A FISHING COMPANY, LLC</header>
+<header>
+  <div class="wrap topbar">
+    <div class="mark">A FISHING COMPANY<span>, LLC</span></div>
+    <div class="loc">Miami, Florida</div>
+  </div>
+</header>
+
 <section class="hero">
-  <h1>Kayak Rentals and Gear, Miami Style</h1>
-  <p>A Fishing Company, LLC is the business behind the boats: kayak rentals and the gear we actually fish with, coming to Miami-Dade.</p>
-</section>
-<section class="cards">
-  <div class="card">
-    <h2>Kayak Rentals</h2>
-    <span class="soon">COMING SOON</span>
-    <p>Rent a rigged fishing kayak and get on the same water we film on. Rental fleet, launch spots and booking open soon.</p>
-  </div>
-  <div class="card">
-    <h2>Gear and Products</h2>
-    <span class="soon">COMING SOON</span>
-    <p>The gear we test on camera, in one place. If it is listed here, it survived real water with us first.</p>
+  <p class="kicker">Media Holding Company</p>
+  <h1>Built on the water.<br><em>Held under one roof.</em></h1>
+  <p>A Fishing Company, LLC is the parent company behind a family of fishing and boating media properties: real boats, real motors, and 13 years of hands-on testing, reaching anglers in every corner of the water.</p>
+  <div class="rule"></div>
+  <div class="stats">
+    <div class="stat"><div class="num">4</div><div class="lab">Media Properties</div></div>
+    <div class="stat"><div class="num">200M+</div><div class="lab">Views Across the Family</div></div>
+    <div class="stat"><div class="num">13</div><div class="lab">Years on the Water</div></div>
+    <div class="stat"><div class="num">100%</div><div class="lab">Real Hands-On Tests</div></div>
   </div>
 </section>
-<section class="visit">
-  <h2>Meanwhile, the fishing lives here</h2>
-  <a class="btn" href="https://aliexfishing.com">Aliex Fishing: tests, reviews and discount codes</a><br>
-  <a class="btn alt" href="https://www.youtube.com/@AliexFolgueira">YouTube: Aliex Folgueira</a>
-  <a class="btn alt" href="https://www.youtube.com/@aliexfishing">YouTube: Aliex Fishing</a>
+
+<section class="portfolio">
+  <div class="wrap">
+    <p class="kicker">The Portfolio</p>
+    <h2>Our Channels</h2>
+    <p class="sub">Four properties, one standard: if it is on camera, it was tested on real water first.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="plat">YouTube — Flagship</div>
+        <h3>Aliex Folgueira</h3>
+        <p class="handle">@aliexfolgueira</p>
+        <p>Boat, motor, water, fun. Big builds, motor tests, and Miami water the way it really is. The flagship channel of the company.</p>
+        <a class="btn" href="https://www.youtube.com/@aliexfolgueira">Visit Channel</a>
+      </div>
+      <div class="card">
+        <div class="plat">YouTube — Reviews</div>
+        <h3>Aliex Fishing</h3>
+        <p class="handle">@aliexfishing</p>
+        <p>Hands-on reviews and long-term tests of kayaks, motors, and gear, plus the discount codes the audience actually uses.</p>
+        <a class="btn" href="https://www.youtube.com/@aliexfishing">Visit Channel</a>
+      </div>
+      <div class="card ai">
+        <div class="plat">YouTube — AI Edition</div>
+        <h3>AliexAi</h3>
+        <p class="handle">@AliexAi</p>
+        <p>The openly AI edition of Aliex: same captain, same vault of real footage, animated by AI and labeled AI on everything. Boats, big tech, and the physics of the water.</p>
+        <a class="btn" href="https://www.youtube.com/@AliexAi">Visit Channel</a>
+      </div>
+      <div class="card">
+        <div class="plat">YouTube — Deep Cuts</div>
+        <h3>The Warehouse</h3>
+        <p class="handle">The Warehouse Kayak and Boat Reviews</p>
+        <p>Shows, dealers, walkthroughs, and deep cuts from the archive, run by Sofi Pardo. The long memory of the company.</p>
+        <span class="btn soon">Part of the Family</span>
+      </div>
+    </div>
+  </div>
 </section>
-<footer>A Fishing Company, LLC, Miami, Florida</footer>
+
+<section class="ventures">
+  <div class="wrap">
+    <p class="kicker">Next Ventures</p>
+    <h2>Kayak Rentals and Gear, Miami-Dade</h2>
+    <p>The company is building a rental fleet and a gear shop on the same water the channels film on. If it is listed, it survived real water with us first.</p>
+    <span class="soon">Coming Soon</span>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    A Fishing Company, LLC, Miami, Florida<br>
+    Creator site and brand work: <a href="https://aliexfishing.com">aliexfishing.com</a>
+  </div>
+</footer>
 </body>
 </html>
